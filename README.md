@@ -4,7 +4,7 @@
 
 <p align="center">Turn the clothes you already own into outfits.</p>
 
-<p align="center"><a href="https://apps.apple.com/app/id6850379332"><b>Download on the App Store</b></a> · <a href="media/demo.mp4"><b>Watch the demo (57 sec)</b></a></p>
+<p align="center"><a href="https://apps.apple.com/app/id6850379332"><b>Download on the App Store</b></a></p>
 
 <p align="center">Free · iPhone · English & Türkçe</p>
 
