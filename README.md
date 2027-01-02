@@ -14,9 +14,13 @@
   <img src="images/outfits.jpg" width="30%" alt="Saved outfits">
 </p>
 
-<p align="center"><a href="https://www.tiktok.com/@closetra.app"><img src="media/tour.gif" width="280" alt="A quick tour: clothes fly into the phone, get combined into an outfit, and the app suggests what to wear for the weather"></a></p>
+<p align="center">
+  <a href="https://www.tiktok.com/@closetra.app"><img src="media/tour.gif" width="280" alt="A quick tour: clothes fly into the phone, get combined into an outfit, and the app suggests what to wear for the weather"></a>
+  &nbsp;
+  <a href="https://www.tiktok.com/@closetra.app"><img src="media/coffee.gif" width="280" alt="Animated story: invited for coffee in ten minutes, she opens Closetra, wears the outfit it picks and meets her friend"></a>
+</p>
 
-<p align="center"><sub>A quick tour, captions in Turkish: your whole closet in your pocket, pick pieces to build an outfit, get ideas for the weather. Watch it with sound <a href="https://www.tiktok.com/@closetra.app">on TikTok</a>.</sub></p>
+<p align="center"><sub>Left: a quick tour. Right: coffee in ten minutes, and Closetra picks the outfit. Captions are in Turkish.<br>Watch with sound <a href="https://www.tiktok.com/@closetra.app">on TikTok</a>. The story was animated with AI, the app screens are real.</sub></p>
 
 ## The idea
 
