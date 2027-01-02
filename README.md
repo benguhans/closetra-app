@@ -14,6 +14,10 @@
   <img src="images/outfits.jpg" width="30%" alt="Saved outfits">
 </p>
 
+<p align="center"><a href="https://www.tiktok.com/@closetra.app"><img src="media/tour.gif" width="280" alt="A quick tour: clothes fly into the phone, get combined into an outfit, and the app suggests what to wear for the weather"></a></p>
+
+<p align="center"><sub>A quick tour, captions in Turkish: your whole closet in your pocket, pick pieces to build an outfit, get ideas for the weather. Watch it with sound <a href="https://www.tiktok.com/@closetra.app">on TikTok</a>.</sub></p>
+
 ## The idea
 
 A full closet and still nothing to wear. Closetra keeps every piece you own in one place, then suggests what to put on today: from your own clothes, for today's weather.
@@ -79,7 +83,7 @@ The source code is private. This page only introduces the app.
 
 ## Privacy and contact
 
-No ads, no tracking. [Privacy policy](https://claude.ai/artifact/83erbhTdEQehxc6zvWRzsQ#privacy) · closetra.app@gmail.com
+No ads, no tracking. [Privacy policy](https://claude.ai/artifact/83erbhTdEQehxc6zvWRzsQ#privacy) · closetra.app@gmail.com · [TikTok](https://www.tiktok.com/@closetra.app)
 
 <details>
 <summary><b>Türkçe</b></summary>
